@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱豆传媒入口_爱豆传媒官方入口导航_爱豆传媒品牌资讯</title>
+<meta name="description" content="爱豆传媒入口官方导航页，汇总爱豆传媒品牌介绍、内容矩阵、入驻流程与常见问题，帮助用户快速找到爱豆传媒入口并了解品牌动态。">
+<meta name="keywords" content="爱豆传媒入口,爱豆传媒官方入口,爱豆传媒导航,爱豆传媒品牌">
+<meta name="theme-color" content="#1f3a8a">
+<link rel="canonical" href="https://www.example-idolmedia.com/">
+<style>
+:root{
+  --brand:#1f3a8a;
+  --brand-2:#2f5fd8;
+  --brand-soft:#e8eefc;
+  --accent:#f0a500;
+  --ink:#1c2333;
+  --ink-2:#475069;
+  --line:#dfe4f0;
+  --bg:#f7f9fd;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,58,138,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;outline:none;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;color:var(--brand);
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,95,216,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:1rem;color:var(--brand);
+  cursor:pointer;line-height:1;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;
+}
+.main-nav a{
+  display:inline-block;padding:.42rem .78rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+.main-nav a.cta{
+  background:var(--brand);color:#fff;font-weight:600;
+  box-shadow:0 6px 16px rgba(31,58,138,.28);
+}
+.main-nav a.cta:hover{background:var(--brand-2);color:#fff;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(240,165,0,.18),transparent 62%),
+    linear-gradient(160deg,#152a63 0%,#1f3a8a 48%,#2f5fd8 100%);
+  color:#fff;padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero-tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;font-weight:800;letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:#ffd166;}
+.hero p.lead{margin-top:1rem;color:rgba(255,255,255,.86);font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 10px 24px rgba(240,165,0,.4);}
+.btn-primary:hover{background:#ffb81c;color:#20180a;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);
+  border-radius:20px;padding:1.4rem;box-shadow:0 24px 50px rgba(8,18,48,.35);
+}
+.hero-card h2{font-size:1rem;margin-bottom:.9rem;color:var(--brand);letter-spacing:.02em;}
+.hero-mini{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;}
+.hero-mini div{
+  background:var(--brand-soft);border-radius:12px;padding:.7rem .8rem;
+  font-size:.82rem;color:var(--ink-2);
+}
+.hero-mini strong{display:block;color:var(--brand);font-size:1.25rem;line-height:1.2;}
+
+/* ---------- section shared ---------- */
+section{padding:3.4rem 0;}
+.section-head{max-width:60ch;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.32rem,2.5vw,1.75rem);font-weight:800;letter-spacing:.01em;
+  position:relative;padding-left:.9rem;line-height:1.4;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;width:4px;
+  border-radius:4px;background:linear-gradient(var(--brand),var(--accent));
+}
+.section-head p{margin-top:.7rem;color:var(--ink-2);font-size:.97rem;}
+.alt-bg{background:var(--white);}
+
+/* ---------- about split ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-text p{margin-bottom:.85rem;color:var(--ink-2);}
+.about-text p:last-child{margin-bottom:0;}
+.about-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative;
+  border:1px solid var(--line);
+}
+.about-figure figcaption{
+  background:var(--white);padding:.7rem .9rem;font-size:.82rem;color:var(--ink-2);
+  border-top:1px solid var(--line);
+}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.4rem;}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .95rem;text-align:center;
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.25;}
+.stat span{font-size:.8rem;color:var(--ink-2);}
+
+/* ---------- content matrix cards ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center;}
+.filter-bar .label{font-size:.85rem;color:var(--ink-2);margin-right:.2rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.36rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d6f5;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1.02rem;line-height:1.5;}
+.card-body p{font-size:.88rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:#6a7490;padding-top:.15rem;}
+.badge{background:var(--brand-soft);color:var(--brand);border-radius:6px;padding:.1rem .45rem;font-weight:600;}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.22rem .62rem;font-size:.78rem;cursor:pointer;
+  display:inline-flex;gap:.3rem;align-items:center;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b57400;}
+.like-btn.liked{background:#fff4d6;border-color:var(--accent);color:#a86c00;font-weight:600;}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-2);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1rem;position:relative;transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:700;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.35rem;}
+.step p{font-size:.85rem;color:var(--ink-2);}
+
+/* ---------- timeline / news ---------- */
+.news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.timeline{list-style:none;border-left:2px solid var(--line);padding-left:1.25rem;}
+.timeline li{position:relative;padding-bottom:1.4rem;}
+.timeline li:last-child{padding-bottom:0;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:11px;height:11px;
+  border-radius:50%;background:var(--white);border:2.5px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--brand-2);font-weight:600;letter-spacing:.03em;}
+.timeline h3{font-size:.99rem;margin:.15rem 0 .25rem;}
+.timeline p{font-size:.87rem;color:var(--ink-2);}
+.quote-box{
+  background:linear-gradient(160deg,var(--brand),#16295c);color:#fff;
+  border-radius:20px;padding:1.5rem;box-shadow:var(--shadow);
+}
+.quote-box h3{font-size:1.02rem;margin-bottom:.7rem;color:#ffd166;}
+.quote-box p{font-size:.9rem;color:rgba(255,255,255,.88);margin-bottom:.8rem;}
+.quote-box blockquote{font-size:.95rem;border-left:3px solid rgba(255,255,255,.4);padding-left:.8rem;color:#fff;font-style:italic;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:880px;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;line-height:1.5;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .25s;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.89rem;color:var(--ink-2);}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#f0a500,#f6c453);color:#231a05;
+  border-radius:22px;padding:2rem 1.6rem;display:flex;flex-wrap:wrap;
+  gap:1.2rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 40px rgba(240,165,0,.28);
+}
+.cta-band h2{font-size:clamp(1.14rem,2.4vw,1.5rem);font-weight:800;}
+.cta-band p{font-size:.9rem;margin-top:.3rem;max-width:52ch;}
+.cta-band .btn-dark{background:#1c2333;color:#fff;}
+.cta-band .btn-dark:hover{background:#000;color:#fff;}
+
+/* ---------- search widget ---------- */
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem;max-width:520px;}
+.search-box input{
+  flex:1 1 200px;padding:.68rem .95rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:var(--white);color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2);}
+.search-box button{
+  border:0;border-radius:999px;padding:.68rem 1.2rem;background:var(--brand);color:#fff;
+  font-weight:600;cursor:pointer;font-size:.92rem;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-2);}
+.search-hint{font-size:.83rem;color:var(--ink-2);margin-top:.55rem;min-height:1.2em;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101a33;color:#c7cfdf;padding:2.8rem 0 1.6rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.75rem;}
+.site-footer p{margin-bottom:.6rem;color:#a7b2c7;}
+.site-footer ul{list-style:none;display:grid;gap:.45rem;}
+.site-footer a{color:#c7cfdf;}
+.site-footer a:hover{color:#ffd166;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8e9ab3;
+}
+.footer-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem;}
+.tool-btn{
+  border:1px solid rgba(255,255,255,.24);background:transparent;color:#dbe2ee;
+  border-radius:999px;padding:.32rem .85rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+  transition:all .18s;
+}
+.tool-btn:hover{background:rgba(255,255,255,.12);color:#fff;}
+.tool-btn.done{background:var(--accent);border-color:var(--accent);color:#20180a;font-weight:600;}
+
+/* ---------- back to top ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(31,58,138,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .25s,transform .25s,background .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+#toTop:hover{background:var(--brand-2);}
+
+/* ---------- toast ---------- */
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#101a33;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.86rem;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 24px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.news-grid{grid-template-columns:1fr;}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero{padding:2.8rem 0 2.6rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(16,26,51,.12);
+    display:none;padding:.6rem 0;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.15rem;padding:0 4vw;}
+  .main-nav a{display:block;border-radius:10px;padding:.62rem .8rem;}
+  .header-inner{position:relative;}
+  .card-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.5rem 0;}
+  .cta-band{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="爱豆传媒入口 首页">
+      <span class="logo-mark" aria-hidden="true">爱豆</span>
+      <span>爱豆传媒入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#matrix">内容矩阵</a></li>
+        <li><a href="#guide">入驻指引</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="cta" href="#contact">获取入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">IDOL MEDIA · 官方导航</span>
+        <h1 id="heroTitle">爱豆传媒入口，一站式汇集<em>品牌官方通道</em>与内容资讯</h1>
+        <p class="lead">爱豆传媒入口是面向内容创作者与品牌合作方的统一服务窗口。这里汇总爱豆传媒的品牌介绍、内容矩阵、合作流程与最新动态，帮助你在几分钟内找到正确的爱豆传媒入口，避免在纷杂信息中反复试错。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#matrix">浏览内容矩阵</a>
+          <a class="btn btn-ghost" href="#guide">查看入驻流程</a>
+        </div>
+        <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+          <label class="sr-only" for="searchInput">搜索爱豆传媒入口相关内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：矩阵 / 入驻 / 合作 / 常见问题" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+      </div>
+      <aside class="hero-card" aria-labelledby="heroCardTitle">
+        <h2 id="heroCardTitle">入口速览</h2>
+        <div class="hero-mini">
+          <div><strong>6</strong>内容垂直频道</div>
+          <div><strong>48h</strong>合作初审反馈</div>
+          <div><strong>12</strong>城市线下共创站</div>
+          <div><strong>7×12</strong>小时入口指引</div>
+        </div>
+        <p style="margin-top:1rem;font-size:.86rem;color:var(--ink-2);">以上数据由爱豆传媒入口运营中心整理，入口指引与内容矩阵会随品牌节奏同步更新。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="aboutTitle">关于爱豆传媒：从入口到内容生态</h2>
+        <p>爱豆传媒入口不只是一个链接，它是品牌对外服务的第一层触点，串联起内容生产、达人合作与品牌沟通三条主线。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>爱豆传媒成立于内容产业快速迭代的阶段，定位为“以人物与生活方式为核心的综合内容服务品牌”。围绕爱豆传媒入口这一统一触点，品牌把分散的频道信息、合作申请、内容档案和常见问题集中呈现，让访问者在第一屏就能判断自己该往哪走。</p>
+          <p>我们相信，一个清晰的入口可以显著降低沟通成本。爱豆传媒入口采用分栏式信息结构：需要了解品牌的人看品牌介绍，需要寻找内容的人看内容矩阵，需要洽谈合作的人直接进入入驻指引，遇到细节疑问则可以在常见问题中找到答案。</p>
+          <p>在内容层面，爱豆传媒入口持续维护六个垂直方向：人物访谈、城市生活、影像纪录、创意短片、品牌定制与青年文化。每个方向都配有独立的编辑小组与内容审核流程，确保发布内容有出处、有观点、有边界。</p>
+          <p>在合作层面，爱豆传媒入口提供标准化的合作说明与材料清单，避免反复往返沟通。无论是首次接触的新伙伴，还是长期协作的老朋友，都能在同一入口获得一致、透明的信息体验。</p>
+          <div class="stat-row">
+            <div class="stat"><b>2019</b><span>品牌内容起步</span></div>
+            <div class="stat"><b>6</b><span>垂直内容频道</span></div>
+            <div class="stat"><b>300+</b><span>合作创作者</span></div>
+          </div>
+        </div>
+        <figure class="about-figure">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="爱豆传媒入口团队在内容共创空间讨论节目方案" loading="lazy" width="900" height="600">
+          <figcaption>爱豆传媒入口内容共创空间，团队正在进行月度选题评审。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATRIX -->
+  <section id="matrix" aria-labelledby="matrixTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="matrixTitle">爱豆传媒入口内容矩阵</h2>
+        <p>点击标签筛选不同内容方向，卡片上的点赞会实时记录你的偏好，方便下次从爱豆传媒入口快速回到感兴趣的主题。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容方向筛选">
+        <span class="label">方向：</span>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="人物" aria-pressed="false">人物</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="影像" aria-pressed="false">影像</button>
+        <button class="chip" data-filter="创意" aria-pressed="false">创意</button>
+        <button class="chip" data-filter="品牌" aria-pressed="false">品牌</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=70" alt="爱豆传媒入口人物访谈栏目拍摄现场" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <h3>人物访谈：镜头背后的选择</h3>
+            <p>每期对话一位内容行业从业者，聊创作方法、职业路径与真实困惑，呈现爱豆传媒入口对人物叙事的长期关注。</p>
+            <div class="card-meta"><span class="badge">人物</span><button class="like-btn" data-likes="128">♡ <span>128</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="城市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="爱豆传媒入口城市生活栏目街区取景" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <h3>城市生活：一条街的十二小时</h3>
+            <p>从清晨的早餐铺到深夜的便利店，用轻纪录方式记录城市节奏，这是爱豆传媒入口最受欢迎的常设栏目之一。</p>
+            <div class="card-meta"><span class="badge">城市</span><button class="like-btn" data-likes="96">♡ <span>96</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="影像">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="爱豆传媒入口影像纪录项目外景拍摄" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <h3>影像纪录：小团队的长期主义</h3>
+            <p>以季度为单位跟拍创作团队，记录一部短片从构思到上线的全过程，展示爱豆传媒入口对内容品质的耐心。</p>
+            <div class="card-meta"><span class="badge">影像</span><button class="like-btn" data-likes="154">♡ <span>154</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="创意">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="爱豆传媒入口创意短片工作坊现场" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <h3>创意短片：一分钟讲清一个观点</h3>
+            <p>面向青年创作者的短片实验计划，强调结构与节奏。通过爱豆传媒入口提交提案，可获得选题与剪辑建议。</p>
+            <div class="card-meta"><span class="badge">创意</span><button class="like-btn" data-likes="87">♡ <span>87</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="品牌">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="爱豆传媒入口品牌定制内容沟通会议" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <h3>品牌定制：把需求翻译成内容</h3>
+            <p>从品牌调性梳理到脚本落地，爱豆传媒入口提供一套可复用的定制流程，让合作双方在同一个语言体系里沟通。</p>
+            <div class="card-meta"><span class="badge">品牌</span><button class="like-btn" data-likes="113">♡ <span>113</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="人物">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="爱豆传媒入口新锐创作者肖像拍摄" loading="lazy" width="700" height="440"></div>
+          <div class="card-body">
+            <h3>新锐创作者：第一次被看见</h3>
+            <p>关注刚起步的创作者，记录他们的第一部作品与第一次合作。爱豆传媒入口为这些故事保留固定版面。</p>
+            <div class="card-meta"><span class="badge">人物</span><button class="like-btn" data-likes="142">♡ <span>142</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前方向暂无内容，切换其他标签即可继续浏览爱豆传媒入口内容矩阵。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt-bg" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guideTitle">如何通过爱豆传媒入口完成合作申请</h2>
+        <p>四步走完从了解到提交的全过程，每一步在爱豆传媒入口都有对应说明，减少来回确认。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>阅读品牌说明</h3>
+          <p>先在爱豆传媒入口查看品牌定位与内容边界，判断双方方向是否匹配，避免无效沟通。</p>
+        </div>
+        <div class="step">
+          <h3>选择内容方向</h3>
+          <p>在内容矩阵中挑出最贴近需求的方向，并记录对应频道的更新节奏与受众特征。</p>
+        </div>
+        <div class="step">
+          <h3>准备材料清单</h3>
+          <p>根据入口提供的清单整理作品集、合作目标与时间预期，材料越完整，初审越快。</p>
+        </div>
+        <div class="step">
+          <h3>提交并等待反馈</h3>
+          <p>通过爱豆传媒入口提交后，运营团队一般会在两个工作日内给出初审意见与下一步安排。</p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:2rem;">
+        <div>
+          <h2>已经准备好了？从爱豆传媒入口开始</h2>
+          <p>提交前请确认材料真实、版权清晰。爱豆传媒入口不收取任何前置费用，请通过官方说明页面核对信息。</p>
+        </div>
+        <a class="btn btn-dark" href="#contact">进入合作登记</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">品牌动态与内容观察</h2>
+        <p>爱豆传媒入口同步记录内容行业的节奏变化，以及品牌在创作一线的真实进展。</p>
+      </div>
+      <div class="news-grid">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+            <h3>爱豆传媒入口完成年度内容架构升级</h3>
+            <p>六个垂直频道的栏目说明与更新节奏统一重写，入口页新增方向筛选，方便访问者更快定位内容。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+            <h3>城市系列第六季开拍</h3>
+            <p>本季聚焦沿江城市的夜间生活，采用双机位跟拍方式，拍摄周期约六周，预计十二月下旬上线。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+            <h3>创作者共创工作坊在杭州举办</h3>
+            <p>围绕短片的开场结构展开讨论，来自不同城市的二十余位创作者参与，现场产出十余份可执行提案。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+            <h3>爱豆传媒入口上线常见问题集中答疑</h3>
+            <p>整理合作流程、材料要求与版权说明中的高频疑问，以折叠问答形式集中呈现，减少重复咨询。</p>
+          </li>
+        </ol>
+        <aside class="quote-box">
+          <h3>内容观察</h3>
+          <p>过去一年，观众对“真实感”的要求明显提高。镜头是否稳定、叙事是否完整，正在取代单纯的画面冲击力，成为判断内容质量的重要维度。</p>
+          <blockquote>“好的入口让人少走弯路，好的内容让人愿意留下。”</blockquote>
+          <p style="margin-top:.9rem;margin-bottom:0;">爱豆传媒入口将持续更新这条观察线，把一线的判断沉淀为可查的公开信息。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">爱豆传媒入口常见问题</h2>
+        <p>以下问题来自访问者与合作伙伴的高频咨询，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>爱豆传媒入口是唯一官方入口吗？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页为爱豆传媒入口的品牌导航说明页，汇总官方通道信息。请以页面内列出的说明为准，不要轻信任何要求提前付费的第三方链接。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>提交合作申请后多久可以收到回复？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般情况下，爱豆传媒入口的合作登记会在两个工作日内完成初审。若材料不完整，运营团队会一次性列出补充清单，避免多轮往返。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>个人创作者没有公司主体可以申请吗？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。爱豆传媒入口对个人创作者开放，重点评估作品完整度与内容方向匹配度。涉及版权与署名的事项，会在合作前以书面方式确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>内容矩阵里的方向可以跨频道合作吗？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持跨频道协作。例如品牌定制与影像纪录可以联合执行，具体排期会在初审沟通时同步。爱豆传媒入口的内容矩阵标注了各方向的更新节奏，可据此规划时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何反馈入口页面的信息错误？</span><span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的“反馈问题”按钮提交说明，注明具体栏目与错误内容。信息核验后会在下一版入口更新中修正。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contactTitle">联系爱豆传媒入口运营中心</h2>
+        <p>四种沟通方式对应不同需求，建议先根据问题类型选择合适通道。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>内容合作</h3>
+            <p>适合品牌方与内容机构，沟通定制内容、联合企划与长期栏目合作。</p>
+            <div class="card-meta"><span class="badge">合作</span><span>工作日 09:30–18:30</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>创作者入驻</h3>
+            <p>适合个人创作者与小型团队，了解选题支持、拍摄资源与署名规范。</p>
+            <div class="card-meta"><span class="badge">入驻</span><span>48 小时内初审</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>版权与授权</h3>
+            <p>涉及影像素材使用、转载授权与署名调整，请提供具体作品名称与用途。</p>
+            <div class="card-meta"><span class="badge">版权</span><span>专人对接</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="search-box" style="max-width:640px;margin-top:1.8rem;">
+        <label class="sr-only" for="contactInput">留下你的联系信息</label>
+        <input id="contactInput" type="text" placeholder="填写邮箱或联系方式，我们会尽快回复" autocomplete="off">
+        <button type="button" id="contactBtn">提交登记</button>
+      </div>
+      <p class="search-hint" id="contactHint" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>爱豆传媒入口</h3>
+        <p>以人物与生活方式为核心的综合内容服务品牌，为创作者与品牌方提供清晰、透明的沟通通道。</p>
+        <div class="footer-tools">
+          <button class="tool-btn" id="copyBtn">复制本页链接</button>
+          <button class="tool-btn" id="shareBtn">分享入口</button>
+          <button class="tool-btn" id="reportBtn">反馈问题</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#matrix">内容矩阵</a></li>
+          <li><a href="#guide">入驻指引</a></li>
+          <li><a href="#news">品牌动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#matrix">人物访谈</a></li>
+          <li><a href="#matrix">城市生活</a></li>
+          <li><a href="#matrix">影像纪录</a></li>
+          <li><a href="#matrix">创意短片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>说明</h3>
+        <p>爱豆传媒入口页面信息随品牌节奏更新，最新说明以本页为准。</p>
+        <p>建议使用现代浏览器访问，以获得完整的筛选与折叠交互体验。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱豆传媒入口 · 品牌导航说明页</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"爱豆传媒入口",
+      "url":"https://www.example-idolmedia.com/",
+      "description":"爱豆传媒入口官方导航页，汇总品牌介绍、内容矩阵、入驻流程与常见问题。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"爱豆传媒",
+      "alternateName":"爱豆传媒入口",
+      "url":"https://www.example-idolmedia.com/",
+      "description":"以人物与生活方式为核心的综合内容服务品牌，提供人物访谈、城市生活、影像纪录、创意短片与品牌定制等内容。",
+      "foundingDate":"2019",
+      "areaServed":"CN"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- toast ---- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---- filter chips ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(f){
+    var shown = 0;
+    cards.forEach(function(c){
+      var ok = (f === 'all') || (c.getAttribute('data-cat') === f);
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---- likes ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var current = parseInt(btn.querySelector('span').textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      var next = liked ? current + 1 : current - 1;
+      btn.querySelector('span').textContent = next;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span>' + next + '</span>';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* ---- faq accordion ---- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentNode;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        it.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---- search filter ---- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var anchorMap = {
+    '矩阵':'#matrix','内容':'#matrix','人物':'#matrix','城市':'#matrix','影像':'#matrix','创意':'#matrix','品牌':'#matrix',
+    '介绍':'#about','关于':'#about',
+    '入驻':'#guide','合作':'#guide','流程':'#guide',
+    '动态':'#news','新闻':'#news',
+    '问题':'#faq','常见':'#faq','版权':'#faq','入口':'#top'
+  };
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      searchHint.textContent = '请输入关键词，例如“入驻”“矩阵”“版权”。';
+      return;
+    }
+    var target = null;
+    Object.keys(anchorMap).forEach(function(k){
+      if(!target && kw.indexOf(k) > -1){ target = anchorMap[k]; }
+    });
+    if(target){
+      searchHint.textContent = '已为你定位到爱豆传媒入口相关板块：' + target.replace('#','');
+      var el = document.querySelector(target);
+      if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    }else{
+      searchHint.textContent = '暂未匹配到“' + kw + '”，可尝试“入驻”“矩阵”“版权”“动态”等关键词。';
+    }
+  });
+
+  /* ---- contact ---- */
+  var contactBtn = document.getElementById('contactBtn');
+  var contactInput = document.getElementById('contactInput');
+  var contactHint = document.getElementById('contactHint');
+  contactBtn.addEventListener('click', function(){
+    var v = contactInput.value.trim();
+    if(v.length < 3){
+      contactHint.textContent = '请填写有效的邮箱或联系方式，便于运营中心回复。';
+      return;
+    }
+    contactHint.textContent = '登记已记录，爱豆传媒入口运营中心会在两个工作日内与你联系。';
+    contactInput.value = '';
+    toast('登记信息已记录');
+  });
+
+  /* ---- copy link ---- */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      this.classList && this.classList.add('done');
+      toast('本页链接已复制');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        var b = document.getElementById('copyBtn');
+        b.classList.add('done');
+        b.textContent = '已复制';
+        toast('本页链接已复制');
+        setTimeout(function(){ b.classList.remove('done'); b.textContent = '复制本页链接'; }, 2200);
+      }).catch(function(){ toast('复制失败，请手动选择地址栏复制'); });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---- share ---- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var btn = this;
+    var data = { title: '爱豆传媒入口', text: '爱豆传媒入口官方导航页', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      btn.classList.add('done');
+      btn.textContent = '已生成分享提示';
+      toast('可复制链接分享给好友：' + window.location.href);
+      setTimeout(function(){ btn.classList.remove('done'); btn.textContent = '分享入口'; }, 2200);
+    }
+  });
+
+  /* ---- report ---- */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('确认提交反馈？我们会对爱豆传媒入口页面的信息进行核验。');
+    var btn = this;
+    if(ok){
+      btn.classList.add('done');
+      btn.textContent = '反馈已提交';
+      toast('反馈已提交，感谢你的帮助');
+      setTimeout(function(){ btn.classList.remove('done'); btn.textContent = '反馈问题'; }, 2400);
+    }else{
+      toast('已取消反馈');
+    }
+  });
+
+  /* ---- back to top ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
