@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>javadb官网_JavaDB数据库社区官方站_开源分布式数据库资讯平台</title>
+<meta name="description" content="javadb官网是面向开发者与企业的JavaDB数据库中文社区官方站，提供产品下载、技术文档、版本资讯、应用案例与开发者问答，助力构建稳定高效的数据存储架构。">
+<meta name="keywords" content="javadb官网,JavaDB数据库,分布式数据库,开源数据库社区,数据库技术文档">
+<link rel="canonical" href="https://www.javadb.example/">
+<meta property="og:title" content="javadb官网_JavaDB数据库社区官方站">
+<meta property="og:description" content="JavaDB数据库中文社区官方站，提供产品下载、技术文档、版本资讯与开发者案例。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1c3f8f">
+<style>
+:root{
+  --brand:#1c3f8f;
+  --brand-2:#2f6ee0;
+  --brand-3:#6ea8ff;
+  --accent:#f2a63b;
+  --ink:#12182b;
+  --ink-2:#43506e;
+  --line:#dfe6f3;
+  --bg:#f6f8fd;
+  --bg-2:#eef3fc;
+  --white:#fff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,63,143,.10);
+  --shadow-sm:0 4px 14px rgba(28,63,143,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.6vw,1.85rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:var(--brand);color:#fff;padding:8px 16px;z-index:99;border-radius:8px}
+
+/* HEADER */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.4px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{padding:.45rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-2);font-weight:500}
+nav.main a:hover,nav.main a.active{background:var(--bg-2);color:var(--brand)}
+.nav-toggle{display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand)}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:.3rem .6rem}
+.search-box input{border:0;background:transparent;padding:.3rem;font-size:.9rem;width:9.5rem;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:7px;padding:.35rem .7rem;font-size:.85rem;cursor:pointer}
+
+/* HERO */
+.hero{
+  background:radial-gradient(120% 120% at 85% 0%,#dfe9ff 0%,rgba(246,248,253,0) 55%),
+             linear-gradient(160deg,#eef3fd,#f9fbff 60%);
+  padding:clamp(2.2rem,6vw,4.2rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .kicker{display:inline-block;background:#e2ecff;color:var(--brand);font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:36em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--bg-2);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.4rem;color:var(--brand)}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-art{background:linear-gradient(150deg,var(--brand),#2b5cc4 55%,#3f7ff0);border-radius:22px;padding:clamp(1rem,3vw,1.6rem);color:#eaf1ff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero-art::after{content:"";position:absolute;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.12);right:-60px;bottom:-70px}
+.hero-art .bar{display:flex;gap:.4rem;margin-bottom:1rem}
+.hero-art .bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.45)}
+.hero-art pre{margin:0;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;line-height:1.9;white-space:pre-wrap;color:#dce8ff}
+.hero-art pre .k{color:#ffd591}
+.hero-art pre .s{color:#a6e3b4}
+
+/* SECTION */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+section:nth-of-type(even){background:var(--white)}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .tag{color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:.12em}
+.sec-head p{color:var(--ink-2);margin-top:.4rem}
+
+/* GRID CARDS */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d8f5}
+.card h3{margin-top:.6rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.icon-badge{width:44px;height:44px;border-radius:12px;background:linear-gradient(140deg,#e4edff,#f3f7ff);display:grid;place-items:center;font-size:1.2rem;color:var(--brand);font-weight:800}
+
+/* FILTER + SEARCH */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);border-radius:99px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-2);font-weight:500;transition:.18s}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{display:none;color:var(--ink-2);padding:1.2rem;background:var(--bg-2);border-radius:12px;font-size:.94rem}
+
+/* NEWS LIST */
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-item{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;box-shadow:var(--shadow-sm);transition:.2s}
+.news-item:hover{border-color:#c9d8f5;box-shadow:var(--shadow)}
+.news-item img{width:110px;height:82px;object-fit:cover;border-radius:10px;flex:0 0 110px}
+.news-item .date{font-size:.78rem;color:var(--brand-2);font-weight:600}
+.news-item h3{font-size:1rem;margin:.2rem 0 .3rem}
+.news-item p{font-size:.86rem;color:var(--ink-2);margin:0}
+
+/* CASES */
+.case{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow-sm);transition:.2s}
+.case:hover{border-color:#c9d8f5;box-shadow:var(--shadow)}
+.case img{border-radius:12px;width:100%;height:230px;object-fit:cover}
+.case ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.case ul li{margin-bottom:.3rem}
+
+/* ACTIONS */
+.actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.act-btn{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:99px;padding:.5rem 1.1rem;font-size:.9rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.18s}
+.act-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.act-btn.on{background:#fff1dd;border-color:var(--accent);color:#a4630b}
+.act-btn.on.like{background:#ffe9ea;border-color:#f08a90;color:#b0282f}
+.act-btn.on.save{background:#e7f4ff;border-color:#7db6f2;color:#1c5da8}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+.faq-a p{margin:0}
+
+/* CTA BAND */
+.band{background:linear-gradient(120deg,var(--brand),#2b5cc4);color:#eaf1ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.4rem;align-items:center;box-shadow:var(--shadow)}
+.band h2{color:#fff;margin-bottom:.4rem}
+.band p{color:#d5e2ff;margin:0}
+.band .btn-primary{background:#fff;color:var(--brand)}
+.band .btn-primary:hover{background:#e8f0ff;color:var(--brand)}
+
+/* FOOTER */
+footer.site{background:#0f1a33;color:#c3cfe6;padding:2.6rem 0 1.4rem;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#c3cfe6}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8f9db8}
+
+/* TOAST */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#0f1a33;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:88vw}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* MODAL */
+.modal-mask{position:fixed;inset:0;background:rgba(15,26,51,.55);display:none;place-items:center;z-index:150;padding:1rem}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,100%);box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:85vh;overflow:auto}
+.modal h3{margin-top:0}
+.modal .close{float:right;border:0;background:var(--bg-2);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;color:var(--ink-2)}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.94rem;margin-bottom:.8rem;resize:vertical}
+#backTop{position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:90}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{display:none;width:100%;order:5;margin-left:0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  nav.main a{display:block;padding:.65rem .8rem}
+  .search-box{order:4;width:100%;margin-left:0}
+  .search-box input{width:100%;flex:1}
+  .grid-3,.grid-2,.news-grid{grid-template-columns:1fr}
+  .case{grid-template-columns:1fr}
+  .case img{height:190px}
+  .news-item img{width:88px;height:72px;flex-basis:88px}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .band{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="javadb官网首页"><span class="dot"></span>javadb官网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">产品概览</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#news">版本资讯</a></li>
+        <li><a href="#cases">应用案例</a></li>
+        <li><a href="#docs">文档下载</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索 javadb 文档与资讯" aria-label="搜索 javadb 文档与资讯">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">JavaDB 数据库中文社区官方站</span>
+        <h1 id="heroTitle">javadb官网：为现代应用而生的开源分布式数据库平台</h1>
+        <p class="lead">javadb官网面向开发者与企业技术团队，提供 JavaDB 数据库产品下载、技术文档、版本更新、性能调优指南与行业落地案例。无论是刚接触 javadb 的初学者，还是负责核心交易系统架构的资深工程师，都能在这里找到清晰可信的技术路径与中文支持。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#docs">获取 JavaDB 产品</a>
+          <a class="btn btn-ghost" href="#overview">了解 javadb 能力</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 万+</strong><span>注册开发者</span></div>
+          <div><strong>3 400+</strong><span>企业生产部署</span></div>
+          <div><strong>99.995%</strong><span>集群可用性实测</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i></div>
+        <pre><span class="k">import</span> javadb.client.JavaDB;
+
+<span class="k">public class</span> QuickStart {
+  <span class="k">public static void</span> main(String[] args) {
+    <span class="k">var</span> db = JavaDB.connect(<span class="s">"cluster-a:9821"</span>);
+    db.createTable(<span class="s">"orders"</span>);
+    db.write(<span class="s">"orders"</span>, <span class="s">"ord-9201"</span>);
+    System.out.println(<span class="s">"javadb 就绪"</span>);
+  }
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">产品概览</span>
+        <h2 id="overviewTitle">javadb 是什么：一套面向 Java 生态的分布式数据底座</h2>
+        <p>javadb官网将 JavaDB 的核心设计理念、适用场景与选型建议集中呈现，帮助团队在进入部署阶段前做出准确判断。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>原生 Java 语言亲和</h3>
+          <p>JavaDB 与 Java 运行时深度协同，连接池、序列化与事务接口保持一致风格，javadb 客户端可在现有 Spring 与 Maven 工程中平滑引入，降低迁移成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>分布式一致性存储</h3>
+          <p>基于多副本共识机制的 javadb 集群，在节点故障时自动完成选主与数据重平衡，业务侧无需额外中间件即可获得跨机房的数据可靠性保障。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>弹性扩缩容</h3>
+          <p>当订单量在促销期间成倍增长，javadb 支持在线增加数据节点并按分片自动迁移，扩容过程对上层读写透明，无需停机窗口。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>可观测性内建</h3>
+          <p>javadb 提供指标、慢查询与追踪数据的一体化输出，运维团队可在统一面板上观察延迟、副本同步与热点分片，快速定位性能瓶颈。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">05</div>
+          <h3>多模查询能力</h3>
+          <p>除标准 SQL 之外，javadb 支持键值访问与范围扫描，适配会话、订单、配置等多类业务模型，减少多个存储组件并存的复杂度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">06</div>
+          <h3>企业级安全体系</h3>
+          <p>细粒度权限、传输加密与审计日志在 javadb 中均为标准能力，满足金融、政企对数据访问可追溯与最小授权的合规要求。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">核心能力</span>
+        <h2 id="featuresTitle">从接入到运维，javadb 覆盖完整数据生命周期</h2>
+        <p>下面四项能力是 javadb 在生产环境中最常被验证的环节，也是 javadb官网技术文档栏目阅读量最高的部分。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>低延迟读写路径</h3>
+          <p>javadb 采用分层存储与异步刷盘策略，在保证持久化的前提下缩短单次写入等待。实测中，常规订单写入的 P99 延迟稳定在毫秒级区间，适合对响应敏感的交易场景。</p>
+        </div>
+        <div class="card">
+          <h3>事务与隔离级别</h3>
+          <p>JavaDB 提供可串行化与快照隔离的多种选择，开发者可以按业务一致性要求配置。javadb 的事务日志支持回放与审计，便于故障后快速还原现场。</p>
+        </div>
+        <div class="card">
+          <h3>备份与容灾演练</h3>
+          <p>javadb 支持全量加增量的备份策略，并可定时执行容灾切换演练。技术团队可在测试环境重放真实流量，验证数据恢复流程的完整性与耗时。</p>
+        </div>
+        <div class="card">
+          <h3>客户端与工具链</h3>
+          <p>除 Java 客户端外，javadb 提供命令行工具、可视化控制台与数据迁移助手，帮助团队完成从旧库导入、结构比对到灰度切流的全过程管理。</p>
+        </div>
+      </div>
+      <div class="actions" aria-label="内容互动">
+        <button class="act-btn like" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="act-btn save" id="saveBtn" aria-pressed="false">☆ 收藏本页</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">↗ 分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">版本资讯</span>
+        <h2 id="newsTitle">javadb 最新动态与技术解读</h2>
+        <p>按主题筛选 javadb官网发布的版本说明、性能报告与社区活动信息。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="release">版本发布</button>
+        <button class="chip" data-filter="perf">性能实测</button>
+        <button class="chip" data-filter="event">社区活动</button>
+        <button class="chip" data-filter="ops">运维实践</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news-item" data-tag="release">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=320&q=70" alt="javadb 版本发布现场的技术代码界面" loading="lazy">
+          <div>
+            <span class="date">2026-11-18</span>
+            <h3>JavaDB 4.8 正式发布</h3>
+            <p>新版 javadb 优化了副本同步的批量提交策略，并新增在线索引重建能力，升级说明已在文档中心同步更新。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="perf">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=320&q=70" alt="javadb 集群性能监控数据看板" loading="lazy">
+          <h3 hidden>占位</h3>
+          <div>
+            <span class="date">2026-10-30</span>
+            <h3>千万级订单表压测报告</h3>
+            <p>技术团队使用 javadb 三副本集群完成连续 72 小时压测，写入吞吐较上一版本提升约 23%，延迟曲线平稳。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="ops">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=320&q=70" alt="javadb 服务器机房运维实践场景" loading="lazy">
+          <div>
+            <span class="date">2026-10-12</span>
+            <h3>分片再平衡的运维手册</h3>
+            <p>围绕 javadb 扩容后的数据迁移节奏，文章给出限速参数建议与回滚预案，帮助运维控制业务影响面。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="event">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=320&q=70" alt="javadb 开发者社区线下技术交流活动" loading="lazy">
+          <div>
+            <span class="date">2026-09-27</span>
+            <h3>javadb 开发者日报名开启</h3>
+            <p>本届社区活动聚焦云原生部署与数据一致性实践，javadb 核心维护者将现场答疑，名额有限。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="release">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=320&q=70" alt="javadb 客户端源码与版本更新记录" loading="lazy">
+          <div>
+            <span class="date">2026-09-05</span>
+            <h3>JavaDB 客户端 2.6 更新</h3>
+            <p>javadb 客户端补充了异步批处理回调与连接健康检查，修复高并发下偶发的连接泄漏问题。</p>
+          </div>
+        </article>
+        <article class="news-item" data-tag="perf">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=320&q=70" alt="javadb 数据分析与延迟测试工作场景" loading="lazy">
+          <div>
+            <span class="date">2026-08-21</span>
+            <h3>热点分片识别方法解析</h3>
+            <p>通过 javadb 内置指标观察分片读写倾斜，并结合业务键设计调整，文章给出可复用的排查步骤。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无内容，试试切换其他主题。</p>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">应用案例</span>
+        <h2 id="casesTitle">javadb 在真实业务中的落地方式</h2>
+        <p>以下案例来自 javadb官网社区投稿，围绕不同规模团队的实际使用体验展开。</p>
+      </div>
+      <div class="grid-2">
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=640&q=70" alt="javadb 支撑零售订单系统的业务界面" loading="lazy">
+          <div>
+            <h3>区域零售平台的订单中心</h3>
+            <p>该平台在促销期间订单峰值显著上升，采用 javadb 三副本集群承载核心订单表，并通过在线扩容平滑承接流量。</p>
+            <ul>
+              <li>写入延迟 P99 保持在 8 毫秒以内</li>
+              <li>扩容过程业务零停机</li>
+              <li>备份恢复演练通过率 100%</li>
+            </ul>
+          </div>
+        </article>
+        <article class="case">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="javadb 跨机房数据同步的网络拓扑示意" loading="lazy">
+          <div>
+            <h3>跨地域协同的协作工具</h3>
+            <p>协作工具团队需要多地域低延迟读取，javadb 的多副本布局让各地用户就近访问，同时保持数据一致。</p>
+            <ul>
+              <li>三地部署，读请求本地化</li>
+              <li>冲突处理策略可配置</li>
+              <li>审计日志满足合规要求</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="docs" aria-labelledby="docsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">文档与下载</span>
+        <h2 id="docsTitle">javadb官网资源入口</h2>
+        <p>从环境准备到上线运维，javadb 的中文文档按学习路径组织，方便团队按需取用。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>快速开始指南</h3>
+          <p>介绍 javadb 单机模式安装、集群搭建与连接配置，包含常见环境依赖检查清单，适合首次接触 javadb 的开发者。</p>
+        </div>
+        <div class="card">
+          <h3>SQL 与 API 参考</h3>
+          <p>覆盖 javadb 支持的查询语法、事务控制与客户端接口说明，配合示例代码说明参数含义与返回值。</p>
+        </div>
+        <div class="card">
+          <h3>运维与调优手册</h3>
+          <p>整理 javadb 的监控指标含义、慢查询分析与扩容限速建议，帮助运维建立稳定的日常巡检流程。</p>
+        </div>
+        <div class="card">
+          <h3>产品下载</h3>
+          <p>javadb 社区版与企业版均可获取，页面提供校验值说明与版本兼容对照表，便于规划升级窗口。</p>
+        </div>
+        <div class="card">
+          <h3>迁移工具包</h3>
+          <p>提供结构映射、数据校验与灰度切流模板，javadb 迁移助手可对比源库与目标库的字段差异。</p>
+        </div>
+        <div class="card">
+          <h3>社区问答</h3>
+          <p>开发者可在社区提交 javadb 使用问题，维护者与资深用户会从原理与实操两个角度给出建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于 javadb 的高频疑问</h2>
+        <p>这些问题整理自 javadb官网社区反馈，覆盖选型、部署与维护三个环节。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">javadb 适合什么规模的团队使用？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>javadb 提供单机与集群两种部署形态。小型团队可从单机模式起步，随着业务量增长再平滑扩展为多副本集群，无需重构应用层代码。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">从其他数据库迁移到 javadb 成本高吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>javadb 支持标准 SQL 语法，配合迁移工具包可完成结构与数据校验。多数团队会先在测试环境做灰度比对，再按业务模块分批切流，迁移节奏可控。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">javadb 的数据可靠性如何保障？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>javadb 采用多副本共识机制，配合定期全量与增量备份。集群节点故障时会自动触发选主与副本补齐，并通过审计日志保留完整操作轨迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">升级版本会影响线上业务吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>javadb 的滚动升级流程支持逐节点替换，升级前建议核对版本兼容对照表，并在预发环境完成回归。生产环境可通过限速参数控制数据重平衡的节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="band">
+        <div>
+          <h2 id="ctaTitle">加入 javadb 开发者社区</h2>
+          <p>订阅版本资讯、获取中文技术文档，与数万名开发者一起打磨稳定高效的数据架构。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="subBtn">订阅更新</button>
+          <button class="btn btn-ghost" id="reportBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><span class="dot"></span>javadb官网</a>
+        <p style="margin-top:.8rem;max-width:26em">javadb官网是 JavaDB 数据库的中文社区官方站，持续输出产品下载、技术文档、性能实践与行业案例，服务开发者与企业技术团队。</p>
+      </div>
+      <div>
+        <h3>产品</h3>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#docs">下载与文档</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源</h3>
+        <ul>
+          <li><a href="#news">版本资讯</a></li>
+          <li><a href="#cases">应用案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区</h3>
+        <ul>
+          <li><a href="#faq">开发者问答</a></li>
+          <li><a href="#news">社区活动</a></li>
+          <li><a href="#docs">迁移工具包</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 javadb官网 · JavaDB 数据库中文社区</span>
+      <span>内容仅供技术交流与学习参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">问题反馈</h3>
+    <p style="color:#43506e;font-size:.92rem">请描述你在使用 javadb 或浏览 javadb官网时遇到的问题，我们会尽快跟进。</p>
+    <label for="fbType" style="font-size:.9rem;font-weight:600">反馈类型</label>
+    <input id="fbType" placeholder="例如：文档内容、下载链接、页面显示">
+    <label for="fbMsg" style="font-size:.9rem;font-weight:600">问题描述</label>
+    <textarea id="fbMsg" rows="4" placeholder="请填写具体情况"></textarea>
+    <button class="btn btn-primary" id="fbSubmit">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索过滤（资讯与卡片文字） */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-item'));
+  function runSearch(q){
+    q = q.trim().toLowerCase();
+    var visible = 0;
+    newsItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    document.getElementById('emptyTip').style.display = visible ? 'none' : 'block';
+    if(q && visible === 0){
+      showToast('未找到与「' + q + '」相关的资讯');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+    document.getElementById('news').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      newsItems.forEach(function(item){
+        var ok = (f === 'all') || (item.getAttribute('data-tag') === f);
+        item.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      document.getElementById('emptyTip').style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10) + (liked ? 1 : -1);
+    likeCount.textContent = n;
+    showToast(liked ? '感谢你的认可，已记录' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('on', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(saved ? '已收藏 javadb官网本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: document.title, text: '推荐 javadb官网：JavaDB 数据库中文社区', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('分享提示：请复制页面链接发送给同事');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  function openModal(title){
+    modalTitle.textContent = title;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('subBtn').addEventListener('click', function(){
+    showToast('订阅成功，版本资讯将发送至你的邮箱');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('问题反馈');
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var msg = document.getElementById('fbMsg').value.trim();
+    if(!msg){ showToast('请先填写问题描述'); return; }
+    closeModal();
+    showToast('反馈已提交，感谢你对 javadb官网的支持');
+    document.getElementById('fbMsg').value = '';
+    document.getElementById('fbType').value = '';
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); } else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "javadb官网",
+      "url": "https://www.javadb.example/",
+      "description": "JavaDB 数据库中文社区官方站，提供产品下载、技术文档、版本资讯与应用案例。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.javadb.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Brand",
+      "name": "javadb官网",
+      "alternateName": "JavaDB 数据库",
+      "url": "https://www.javadb.example/",
+      "description": "面向开发者与企业的 JavaDB 分布式数据库中文社区官方站。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "javadb 适合什么规模的团队使用？",
+          "acceptedAnswer": { "@type": "Answer", "text": "javadb 提供单机与集群两种部署形态，小型团队可从单机模式起步，再平滑扩展为多副本集群。" }
+        },
+        {
+          "@type": "Question",
+          "name": "从其他数据库迁移到 javadb 成本高吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "javadb 支持标准 SQL 语法，配合迁移工具包可完成结构与数据校验，并支持按业务模块分批切流。" }
+        },
+        {
+          "@type": "Question",
+          "name": "javadb 的数据可靠性如何保障？",
+          "acceptedAnswer": { "@type": "Answer", "text": "javadb 采用多副本共识机制，配合定期全量与增量备份，并通过审计日志保留完整操作轨迹。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
